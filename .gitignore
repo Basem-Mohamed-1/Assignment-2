@@ -1,0 +1,5 @@
+/build*/
+/btree
+/btree_tests
+*.bin
+*.dSYM/
